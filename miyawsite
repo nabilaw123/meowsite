@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+ <head>
+ <title>profil saya</title>
+ <link rel="stylesheet"
+href="style.css">
+</head>
+<body>
+ <div class="kartu-profil">
+<img src="Logo SMA alt="foto profil saya">
+  <h1>Nabilla fitri rahmadani</h1>
+  <p>Siswa SMA yang tertarik dengan teknologi dan desain.
+Selamat datang di website pertama saya</p 
+  <a>
+href="https://www.instagram.com/inina_beila">
+Kunjungi instagram Saya</a>
+ </body>
+</html>
